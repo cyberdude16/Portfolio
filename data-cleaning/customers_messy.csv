@@ -1,0 +1,10 @@
+id,full_name,email,phone,joined_date,status,notes
+1,  john doe  ,John.Doe@Example.com,555-1234,01/15/2023,active,prefers email
+1, John Doe,john.doe@example.com,,2023-01-15,ACTIVE,duplicate row
+2,Jane   Smith,jane.smith@example.com,555-5678,2023-02-20,inactive,
+3,  BOB JONES ,bob.jones@example.com,(555) 9012,03/10/2023,active,  leading spaces
+4,alice wong,alice.wong@example.com,555-3344,2023/04/05,PAUSED,
+5,Alice Wong,alice.wong@example.com,555-3344,2023-04-05,active,duplicate
+6,Carlos Garcia,carlos.garcia@example.com,555-7788,not a date,inactive,
+7,   ,,555-0000,,active,no name or email
+8,  Emily   Chen ,emily.chen@example.com,,2023-06-30,ACTIVE,
